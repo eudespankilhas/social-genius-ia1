@@ -16,3 +16,8 @@ Thumbs.db
 .idea/
 .vscode/
 .vercel
+
+# Environment files
+.env
+.env.local
+.env.*.local
